@@ -1,14 +1,14 @@
 {
-  "updateTime": "2026-11-28T16:44:34+00:00",
-  "generatedAt": "2026-11-28T17:13:35+00:00",
+  "updateTime": "2026-11-28T17:52:20+00:00",
+  "generatedAt": "2026-11-28T18:05:39+00:00",
   "periods": [
     {
-      "name": "Today",
+      "name": "This Afternoon",
       "isDaytime": true,
       "temperature": 74,
-      "startTime": "2026-11-28T11:00:00-06:00",
+      "startTime": "2026-11-28T12:00:00-06:00",
       "shortForecast": "Sunny",
-      "detailedForecast": "Sunny, with a high near 74. South southwest wind 10 to 15 mph, with gusts as high as 30 mph.",
+      "detailedForecast": "Sunny, with a high near 74. South southwest wind around 10 mph, with gusts as high as 30 mph.",
       "heat_index": null,
       "high": 74,
       "low": null,
