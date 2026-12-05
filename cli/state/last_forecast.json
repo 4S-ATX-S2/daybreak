@@ -1,16 +1,16 @@
 {
-  "updateTime": "2026-12-05T17:14:43+00:00",
-  "generatedAt": "2026-12-05T17:20:02+00:00",
+  "updateTime": "2026-12-05T17:44:20+00:00",
+  "generatedAt": "2026-12-05T17:59:04+00:00",
   "periods": [
     {
       "name": "Today",
       "isDaytime": true,
-      "temperature": 84,
+      "temperature": 85,
       "startTime": "2026-12-05T11:00:00-06:00",
       "shortForecast": "Chance Rain Showers",
-      "detailedForecast": "A chance of rain showers. Mostly sunny, with a high near 84. South southeast wind 10 to 15 mph, with gusts as high as 30 mph. Chance of precipitation is 40%. New rainfall amounts less than a tenth of an inch possible.",
+      "detailedForecast": "A chance of rain showers. Partly sunny, with a high near 85. South southeast wind 10 to 15 mph, with gusts as high as 30 mph. Chance of precipitation is 40%. New rainfall amounts less than a tenth of an inch possible.",
       "heat_index": null,
-      "high": 84,
+      "high": 85,
       "low": null,
       "pop": 40
     },
