@@ -1,12 +1,12 @@
 {
-  "updateTime": "2026-12-07T22:22:26+00:00",
-  "generatedAt": "2026-12-07T22:29:09+00:00",
+  "updateTime": "2026-12-07T22:42:20+00:00",
+  "generatedAt": "2026-12-07T23:03:06+00:00",
   "periods": [
     {
       "name": "This Afternoon",
       "isDaytime": true,
       "temperature": 61,
-      "startTime": "2026-12-07T16:00:00-06:00",
+      "startTime": "2026-12-07T17:00:00-06:00",
       "shortForecast": "Sunny",
       "detailedForecast": "Sunny. High near 61, with temperatures falling to around 57 in the afternoon. North northeast wind around 5 mph.",
       "heat_index": null,
