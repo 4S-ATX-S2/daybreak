@@ -1,14 +1,14 @@
 {
-  "updateTime": "2026-12-08T20:44:37+00:00",
-  "generatedAt": "2026-12-08T21:19:39+00:00",
+  "updateTime": "2026-12-08T21:18:23+00:00",
+  "generatedAt": "2026-12-08T21:30:17+00:00",
   "periods": [
     {
       "name": "This Afternoon",
       "isDaytime": true,
       "temperature": 60,
       "startTime": "2026-12-08T15:00:00-06:00",
-      "shortForecast": "Cloudy",
-      "detailedForecast": "Cloudy. High near 60, with temperatures falling to around 55 in the afternoon. East wind around 5 mph.",
+      "shortForecast": "Mostly Cloudy",
+      "detailedForecast": "Mostly cloudy. High near 60, with temperatures falling to around 54 in the afternoon. East wind around 5 mph.",
       "heat_index": null,
       "high": 60,
       "low": null,
@@ -20,7 +20,7 @@
       "temperature": 44,
       "startTime": "2026-12-08T18:00:00-06:00",
       "shortForecast": "Mostly Cloudy then Chance Rain Showers",
-      "detailedForecast": "A chance of rain showers after midnight. Mostly cloudy. Low around 44, with temperatures rising to around 48 overnight. North wind around 0 mph. Chance of precipitation is 40%. New rainfall amounts less than a tenth of an inch possible.",
+      "detailedForecast": "A chance of rain showers after midnight. Mostly cloudy. Low around 44, with temperatures rising to around 48 overnight. North wind 0 to 5 mph. Chance of precipitation is 40%. New rainfall amounts less than a tenth of an inch possible.",
       "heat_index": null,
       "high": null,
       "low": 44,
