@@ -1,19 +1,7 @@
 {
-  "updateTime": "2026-12-09T23:42:20+00:00",
-  "generatedAt": "2026-12-09T23:54:17+00:00",
+  "updateTime": "2026-12-10T00:42:19+00:00",
+  "generatedAt": "2026-12-10T00:48:47+00:00",
   "periods": [
-    {
-      "name": "This Afternoon",
-      "isDaytime": true,
-      "temperature": 67,
-      "startTime": "2026-12-09T17:00:00-06:00",
-      "shortForecast": "Sunny",
-      "detailedForecast": "Sunny, with a high near 67. Northwest wind around 5 mph.",
-      "heat_index": null,
-      "high": 67,
-      "low": null,
-      "pop": 0
-    },
     {
       "name": "Tonight",
       "isDaytime": false,
@@ -97,6 +85,18 @@
       "high": null,
       "low": 48,
       "pop": 5
+    },
+    {
+      "name": "Sunday",
+      "isDaytime": true,
+      "temperature": 62,
+      "startTime": "2026-12-13T06:00:00-06:00",
+      "shortForecast": "Mostly Sunny then Chance Rain Showers",
+      "detailedForecast": "A chance of rain showers after noon. Mostly sunny, with a high near 62. North wind 10 to 15 mph, with gusts as high as 30 mph. Chance of precipitation is 30%.",
+      "heat_index": null,
+      "high": 62,
+      "low": null,
+      "pop": 30
     }
   ]
 }
