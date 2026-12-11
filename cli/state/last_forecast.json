@@ -1,12 +1,12 @@
 {
-  "updateTime": "2026-12-11T01:42:36+00:00",
-  "generatedAt": "2026-12-11T01:50:13+00:00",
+  "updateTime": "2026-12-11T02:44:21+00:00",
+  "generatedAt": "2026-12-11T03:06:15+00:00",
   "periods": [
     {
       "name": "Tonight",
       "isDaytime": false,
       "temperature": 36,
-      "startTime": "2026-12-10T19:00:00-06:00",
+      "startTime": "2026-12-10T21:00:00-06:00",
       "shortForecast": "Clear",
       "detailedForecast": "Clear, with a low around 36. West northwest wind around 0 mph.",
       "heat_index": null,
