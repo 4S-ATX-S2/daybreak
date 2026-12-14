@@ -1,14 +1,14 @@
 {
   "updateTime": "2026-12-14T00:42:19+00:00",
-  "generatedAt": "2026-12-14T00:58:17+00:00",
+  "generatedAt": "2026-12-14T01:14:20+00:00",
   "periods": [
     {
       "name": "Tonight",
       "isDaytime": false,
       "temperature": 35,
-      "startTime": "2026-12-13T18:00:00-06:00",
-      "shortForecast": "Partly Cloudy",
-      "detailedForecast": "Partly cloudy, with a low around 35. North northwest wind 5 to 15 mph, with gusts as high as 35 mph.",
+      "startTime": "2026-12-13T19:00:00-06:00",
+      "shortForecast": "Mostly Clear",
+      "detailedForecast": "Mostly clear, with a low around 35. North northwest wind 5 to 15 mph, with gusts as high as 35 mph.",
       "heat_index": null,
       "high": null,
       "low": 35,
