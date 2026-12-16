@@ -1,6 +1,6 @@
 {
-  "updateTime": "2026-12-16T03:44:20+00:00",
-  "generatedAt": "2026-12-16T04:03:06+00:00",
+  "updateTime": "2026-12-16T04:32:17+00:00",
+  "generatedAt": "2026-12-16T04:42:48+00:00",
   "periods": [
     {
       "name": "Tonight",
@@ -17,25 +17,25 @@
     {
       "name": "Wednesday",
       "isDaytime": true,
-      "temperature": 66,
+      "temperature": 67,
       "startTime": "2026-12-16T06:00:00-06:00",
       "shortForecast": "Sunny",
-      "detailedForecast": "Sunny, with a high near 66. South southwest wind 5 to 10 mph, with gusts as high as 25 mph.",
+      "detailedForecast": "Sunny. High near 67, with temperatures falling to around 63 in the afternoon. South southwest wind 5 to 10 mph, with gusts as high as 25 mph.",
       "heat_index": null,
-      "high": 66,
+      "high": 67,
       "low": null,
       "pop": 0
     },
     {
       "name": "Wednesday Night",
       "isDaytime": false,
-      "temperature": 39,
+      "temperature": 40,
       "startTime": "2026-12-16T18:00:00-06:00",
       "shortForecast": "Mostly Clear",
-      "detailedForecast": "Mostly clear, with a low around 39. West northwest wind 0 to 5 mph.",
+      "detailedForecast": "Mostly clear, with a low around 40. Northwest wind 0 to 5 mph.",
       "heat_index": null,
       "high": null,
-      "low": 39,
+      "low": 40,
       "pop": 0
     },
     {
@@ -53,13 +53,13 @@
     {
       "name": "Thursday Night",
       "isDaytime": false,
-      "temperature": 35,
+      "temperature": 36,
       "startTime": "2026-12-17T18:00:00-06:00",
       "shortForecast": "Partly Cloudy",
-      "detailedForecast": "Partly cloudy, with a low around 35. North northeast wind around 0 mph.",
+      "detailedForecast": "Partly cloudy, with a low around 36. Northeast wind around 0 mph.",
       "heat_index": null,
       "high": null,
-      "low": 35,
+      "low": 36,
       "pop": 0
     },
     {
@@ -68,33 +68,33 @@
       "temperature": 64,
       "startTime": "2026-12-18T06:00:00-06:00",
       "shortForecast": "Mostly Sunny",
-      "detailedForecast": "Mostly sunny, with a high near 64. Southwest wind 0 to 5 mph.",
+      "detailedForecast": "Mostly sunny, with a high near 64. West southwest wind around 0 mph.",
       "heat_index": null,
       "high": 64,
       "low": null,
-      "pop": 2
+      "pop": 1
     },
     {
       "name": "Friday Night",
       "isDaytime": false,
-      "temperature": 38,
+      "temperature": 37,
       "startTime": "2026-12-18T18:00:00-06:00",
       "shortForecast": "Mostly Clear",
-      "detailedForecast": "Mostly clear, with a low around 38. North northwest wind 0 to 5 mph.",
+      "detailedForecast": "Mostly clear, with a low around 37. North northwest wind 0 to 5 mph.",
       "heat_index": null,
       "high": null,
-      "low": 38,
+      "low": 37,
       "pop": 0
     },
     {
       "name": "Saturday",
       "isDaytime": true,
-      "temperature": 62,
+      "temperature": 63,
       "startTime": "2026-12-19T06:00:00-06:00",
       "shortForecast": "Sunny",
-      "detailedForecast": "Sunny, with a high near 62. Northeast wind 0 to 5 mph.",
+      "detailedForecast": "Sunny, with a high near 63. Northeast wind 0 to 5 mph.",
       "heat_index": null,
-      "high": 62,
+      "high": 63,
       "low": null,
       "pop": 0
     }

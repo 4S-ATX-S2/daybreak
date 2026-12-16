@@ -39,18 +39,6 @@
         "prior_meets": true,
         "straddle": false,
         "verdict": "Two reads agree. Safe to assert."
-      },
-      {
-        "period": "Thursday Night",
-        "field": "low",
-        "criterion": "Freeze",
-        "threshold": 32,
-        "current": 35,
-        "prior": 35,
-        "current_meets": false,
-        "prior_meets": false,
-        "straddle": false,
-        "verdict": "Two reads agree. Safe to assert."
       }
     ],
     "publish_instruction": "A range that spans a decision point is more honest AND more useful than a single number on one side of it."
