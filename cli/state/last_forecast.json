@@ -1,14 +1,14 @@
 {
-  "updateTime": "2026-12-18T15:06:22+00:00",
-  "generatedAt": "2026-12-18T15:24:16+00:00",
+  "updateTime": "2026-12-18T15:46:19+00:00",
+  "generatedAt": "2026-12-18T16:01:07+00:00",
   "periods": [
     {
       "name": "Today",
       "isDaytime": true,
       "temperature": 66,
-      "startTime": "2026-12-18T09:00:00-06:00",
+      "startTime": "2026-12-18T10:00:00-06:00",
       "shortForecast": "Partly Sunny",
-      "detailedForecast": "Partly sunny, with a high near 66. West wind 0 to 10 mph, with gusts as high as 20 mph.",
+      "detailedForecast": "Partly sunny, with a high near 66. West southwest wind 0 to 10 mph, with gusts as high as 20 mph.",
       "heat_index": null,
       "high": 66,
       "low": null,
