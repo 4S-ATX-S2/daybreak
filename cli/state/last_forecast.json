@@ -1,12 +1,12 @@
 {
-  "updateTime": "2026-12-23T14:42:41+00:00",
-  "generatedAt": "2026-12-23T15:04:14+00:00",
+  "updateTime": "2026-12-23T16:32:30+00:00",
+  "generatedAt": "2026-12-23T17:11:01+00:00",
   "periods": [
     {
       "name": "Today",
       "isDaytime": true,
       "temperature": 57,
-      "startTime": "2026-12-23T09:00:00-06:00",
+      "startTime": "2026-12-23T11:00:00-06:00",
       "shortForecast": "Sunny",
       "detailedForecast": "Sunny. High near 57, with temperatures falling to around 52 in the afternoon. North northwest wind around 15 mph, with gusts as high as 30 mph.",
       "heat_index": null,
