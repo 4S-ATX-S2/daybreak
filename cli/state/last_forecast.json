@@ -1,12 +1,12 @@
 {
-  "updateTime": "2026-12-24T11:42:23+00:00",
-  "generatedAt": "2026-12-24T13:17:05+00:00",
+  "updateTime": "2026-12-24T16:32:48+00:00",
+  "generatedAt": "2026-12-24T16:37:24+00:00",
   "periods": [
     {
       "name": "Today",
       "isDaytime": true,
       "temperature": 57,
-      "startTime": "2026-12-24T07:00:00-06:00",
+      "startTime": "2026-12-24T10:00:00-06:00",
       "shortForecast": "Sunny",
       "detailedForecast": "Sunny, with a high near 57. West wind 0 to 10 mph, with gusts as high as 25 mph.",
       "heat_index": null,
