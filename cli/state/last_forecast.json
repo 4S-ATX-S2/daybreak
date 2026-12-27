@@ -1,12 +1,12 @@
 {
-  "updateTime": "2026-12-27T13:46:18+00:00",
-  "generatedAt": "2026-12-27T13:52:37+00:00",
+  "updateTime": "2026-12-27T16:32:34+00:00",
+  "generatedAt": "2026-12-27T16:48:46+00:00",
   "periods": [
     {
       "name": "Today",
       "isDaytime": true,
       "temperature": 64,
-      "startTime": "2026-12-27T07:00:00-06:00",
+      "startTime": "2026-12-27T10:00:00-06:00",
       "shortForecast": "Sunny",
       "detailedForecast": "Sunny, with a high near 64. North wind 5 to 10 mph, with gusts as high as 20 mph.",
       "heat_index": null,
